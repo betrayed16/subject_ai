@@ -1,0 +1,3 @@
+192.168.70.100:8080 - Non local
+202.131.236.62:8080 - local(suriin wifi)
+password: jn@ai2025
